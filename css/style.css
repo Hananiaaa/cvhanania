@@ -18,7 +18,7 @@ body {
 }
 
 .navbar-brand {
-    color: #d16081 !important;
+    color: #ea386e !important;
     font-weight: 700;
 }
 
@@ -27,7 +27,7 @@ body {
 }
 
 .nav-link.active, .nav-link:hover {
-    color: #d16081 !important;
+    color: #f05c89 !important;
 }
 
 /* --- Layout & Cards (Safe Version) --- */
